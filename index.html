@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetJo</title>
+    <meta
+      name="description"
+      content="PetJo is a professional Flutter-based pet adoption platform that connects loving homes with pets in need. Browse nearby animals, create adoption listings, and connect securely via WhatsApp."
+    />
+    <meta name="keywords" content="pet adoption, Flutter app, animal rescue, pet adoption platform, mobile app">
+    <meta name="author" content="PetJo">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+      rel="stylesheet"
+      href="styles.css"
+    />
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-row">
+        <div class="brand">
+          <img
+            src="assets/img/logo.png"
+            alt="PetJo - Pet Adoption Platform"
+            class="logo"
+            width="48"
+            height="48"
+          />
+          <span class="brand-name">PetJo</span>
+        </div>
+
+        <button
+          id="menuBtn"
+          class="menu-btn"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          aria-controls="mainNav"
+        >
+          <span class="menu-icon"></span>
+        </button>
+
+        <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#gallery" class="nav-link">Screenshots</a></li>
+            <li><a href="#tech" class="nav-link">Technology</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="hero" class="hero" aria-labelledby="hero-title">
+        <div class="hero-background">
+          <div class="floating-element" aria-hidden="true"></div>
+          <div class="floating-element" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-text fade-in">
+              <div class="badge-container">
+                <span class="badge">Flutter Mobile Application</span>
+              </div>
+              <h1 id="hero-title" class="hero-title">Find Your Perfect <span class="highlight">Pet Companion</span></h1>
+              <p class="hero-description">
+                PetJo connects loving homes with pets in need through our intuitive Flutter-based adoption platform. Browse nearby animals, create detailed listings, and connect with owners securely.
+              </p>
+              <div class="hero-stats">
+                <div class="stat">
+                  <span class="stat-number">100+</span>
+                  <span class="stat-label">Successful Adoptions</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">24/7</span>
+                  <span class="stat-label">Platform Availability</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">99%</span>
+                  <span class="stat-label">User Satisfaction</span>
+                </div>
+              </div>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#gallery">
+                  <span class="btn-icon">🖼️</span>
+                  View App Screenshots
+                </a>
+                <a class="btn btn-secondary" href="#contact">
+                  <span class="btn-icon">📧</span>
+                  Request Demo Access
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-visual fade-in">
+              <div class="phone-mockup">
+                <div class="phone-frame">
+                  <img
+                    src="assets/img/home.png"
+                    alt="PetJo mobile application home screen showing pet listings"
+                    class="app-mockup"
+                    loading="eager"
+                    width="280"
+                    height="560"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">About Our Platform</span>
+            <h2 class="section-title">Revolutionizing Pet Adoption</h2>
+            <p class="section-description">
+              PetJo represents a comprehensive mobile solution built with modern technologies to streamline the pet adoption process and create meaningful connections between pets and their future families.
+            </p>
+          </div>
+          
+          <div class="about-grid">
+            <div class="about-item">
+              <div class="about-icon">🏠</div>
+              <h3>Safe Homes</h3>
+              <p>Ensuring every pet finds a secure and loving environment through our verification process.</p>
+            </div>
+            <div class="about-item">
+              <div class="about-icon">🔗</div>
+              <h3>Direct Connections</h3>
+              <p>Facilitating direct communication between potential adopters and pet owners.</p>
+            </div>
+            <div class="about-item">
+              <div class="about-icon">🌍</div>
+              <h3>Local Impact</h3>
+              <p>Focusing on community-based adoption to reduce shelter overcrowding.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Core Capabilities</span>
+            <h2 class="section-title">Platform Features</h2>
+            <p class="section-description">
+              Designed with both adopters and pet owners in mind, PetJo offers a complete suite of features to facilitate successful adoptions.
+            </p>
+          </div>
+          
+          <div class="features-grid">
+            <article class="feature-card fade-in">
+              <div class="feature-icon-container">
+                <div class="feature-icon" aria-hidden="true">
+                  🔒
+                </div>
+              </div>
+              <h3 class="feature-title">Secure Authentication</h3>
+              <p class="feature-description">
+                Enterprise-grade user authentication ensuring safe and verified access to the platform.
+              </p>
+              <ul class="feature-list">
+                <li>Biometric authentication</li>
+                <li>Two-factor verification</li>
+                <li>Secure session management</li>
+              </ul>
+            </article>
+
+            <article class="feature-card fade-in">
+              <div class="feature-icon-container">
+                <div class="feature-icon" aria-hidden="true">
+                  🐾
+                </div>
+              </div>
+              <h3 class="feature-title">Comprehensive Pet Profiles</h3>
+              <p class="feature-description">
+                Create detailed listings with multiple high-quality images, comprehensive descriptions, and precise location data.
+              </p>
+              <ul class="feature-list">
+                <li>Multi-image galleries</li>
+                <li>Health and behavior information</li>
+                <li>Adoption requirements</li>
+              </ul>
+            </article>
+
+            <article class="feature-card fade-in">
+              <div class="feature-icon-container">
+                <div class="feature-icon" aria-hidden="true">
+                  📍
+                </div>
+              </div>
+              <h3 class="feature-title">Intelligent Location Services</h3>
+              <p class="feature-description">
+                Advanced mapping integration with geolocation to help users discover adoptable pets in their vicinity.
+              </p>
+              <ul class="feature-list">
+                <li>Proximity-based search</li>
+                <li>Interactive maps</li>
+                <li>Location-based notifications</li>
+              </ul>
+            </article>
+
+            <article class="feature-card fade-in">
+              <div class="feature-icon-container">
+                <div class="feature-icon" aria-hidden="true">
+                  💬
+                </div>
+              </div>
+              <h3 class="feature-title">Direct Communication</h3>
+              <p class="feature-description">
+                Seamless WhatsApp integration enabling immediate connection between potential adopters and pet owners.
+              </p>
+              <ul class="feature-list">
+                <li>One-tap messaging</li>
+                <li>Secure contact sharing</li>
+                <li>Appointment scheduling</li>
+              </ul>
+            </article>
+
+            <article class="feature-card fade-in">
+              <div class="feature-icon-container">
+                <div class="feature-icon" aria-hidden="true">
+                  🎨
+                </div>
+              </div>
+              <h3 class="feature-title">Professional UI/UX Design</h3>
+              <p class="feature-description">
+                Carefully crafted user experience designed in Figma and implemented with pixel-perfect precision in Flutter.
+              </p>
+              <ul class="feature-list">
+                <li>Intuitive navigation</li>
+                <li>Accessibility compliant</li>
+                <li>Consistent design language</li>
+              </ul>
+            </article>
+
+            <article class="feature-card fade-in">
+              <div class="feature-icon-container">
+                <div class="feature-icon" aria-hidden="true">
+                  📶
+                </div>
+              </div>
+              <h3 class="feature-title">Optimized Performance</h3>
+              <p class="feature-description">
+                Smart caching strategies and offline capabilities ensure smooth operation across various network conditions.
+              </p>
+              <ul class="feature-list">
+                <li>Offline browsing</li>
+                <li>Fast image loading</li>
+                <li>Battery optimization</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section section-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Visual Experience</span>
+            <h2 class="section-title">Application Screenshots</h2>
+            <p class="section-description">
+              Explore the user interface and experience through our application workflow. Click any image for an enhanced view.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="galleryGrid">
+            <figure class="gallery-item fade-in">
+              <button
+                class="gallery-trigger"
+                data-src="assets/img/log-in.png"
+                aria-label="Enlarge login screen screenshot"
+              >
+                <div class="gallery-image-container">
+                  <img
+                    src="assets/img/log-in.png"
+                    alt="PetJo login screen with secure authentication"
+                    loading="lazy"
+                    width="220"
+                    height="440"
+                  />
+                  <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                  </div>
+                </div>
+                <figcaption class="gallery-caption">Secure Login</figcaption>
+              </button>
+            </figure>
+
+            <figure class="gallery-item fade-in">
+              <button
+                class="gallery-trigger"
+                data-src="assets/img/home.png"
+                aria-label="Enlarge home dashboard screenshot"
+              >
+                <div class="gallery-image-container">
+                  <img
+                    src="assets/img/home.png"
+                    alt="PetJo home dashboard featuring pet listings"
+                    loading="lazy"
+                    width="220"
+                    height="440"
+                  />
+                  <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                  </div>
+                </div>
+                <figcaption class="gallery-caption">Home Dashboard</figcaption>
+              </button>
+            </figure>
+
+            <figure class="gallery-item fade-in">
+              <button
+                class="gallery-trigger"
+                data-src="assets/img/browse-pets.png"
+                aria-label="Enlarge pet browsing interface screenshot"
+              >
+                <div class="gallery-image-container">
+                  <img
+                    src="assets/img/browse-pets.png"
+                    alt="Pet browsing interface with filtering options"
+                    loading="lazy"
+                    width="220"
+                    height="440"
+                  />
+                  <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                  </div>
+                </div>
+                <figcaption class="gallery-caption">Browse Pets</figcaption>
+              </button>
+            </figure>
+
+            <figure class="gallery-item fade-in">
+              <button
+                class="gallery-trigger"
+                data-src="assets/img/pet-details.png"
+                aria-label="Enlarge pet details page screenshot"
+              >
+                <div class="gallery-image-container">
+                  <img
+                    src="assets/img/pet-details.png"
+                    alt="Detailed pet profile with information and contact options"
+                    loading="lazy"
+                    width="220"
+                    height="440"
+                  />
+                  <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                  </div>
+                </div>
+                <figcaption class="gallery-caption">Pet Details</figcaption>
+              </button>
+            </figure>
+          </div>
+        </div>
+
+        <div
+          id="lightbox"
+          class="lightbox"
+          aria-hidden="true"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="lightbox-title"
+        >
+          <div class="lightbox-content">
+            <div class="loading-indicator" aria-hidden="true"></div>
+            <button 
+              id="lightboxClose" 
+              class="lightbox-close" 
+              aria-label="Close image viewer"
+            >
+              ×
+            </button>
+            <img 
+              id="lightboxImg" 
+              src="" 
+              alt="" 
+              class="lightbox-image"
+            />
+            <div class="lightbox-navigation">
+              <button id="lightboxPrev" class="nav-btn prev-btn" aria-label="Previous image">
+                ‹
+              </button>
+              <span class="lightbox-counter" id="lightboxCounter">1 / 4</span>
+              <button id="lightboxNext" class="nav-btn next-btn" aria-label="Next image">
+                ›
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tech" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Technical Excellence</span>
+            <h2 class="section-title">Technology Stack</h2>
+            <p class="section-description">
+              Built with modern, scalable technologies to ensure performance, security, and maintainability.
+            </p>
+          </div>
+          
+          <div class="tech-grid">
+            <div class="tech-category">
+              <div class="tech-category-header">
+                <h3 class="tech-category-title">Frontend & Mobile</h3>
+                <div class="tech-category-icon">📱</div>
+              </div>
+              <ul class="tech-list">
+                <li class="tech-item">
+                  <span class="tech-icon" aria-hidden="true">⚙️</span>
+                  <span class="tech-name">Flutter & Dart Framework</span>
+                  <span class="tech-desc">Cross-platform development</span>
+                </li>
+                <li class="tech-item">
+                  <span class="tech-icon" aria-hidden="true">🔄</span>
+                  <span class="tech-name">GetX State Management</span>
+                  <span class="tech-desc">Reactive programming</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tech-category">
+              <div class="tech-category-header">
+                <h3 class="tech-category-title">Backend & Infrastructure</h3>
+                <div class="tech-category-icon">🔐</div>
+              </div>
+              <ul class="tech-list">
+                <li class="tech-item">
+                  <span class="tech-icon" aria-hidden="true">🔑</span>
+                  <span class="tech-name">Supabase Authentication</span>
+                  <span class="tech-desc">Secure user management</span>
+                </li>
+                <li class="tech-item">
+                  <span class="tech-icon" aria-hidden="true">💾</span>
+                  <span class="tech-name">Supabase Database & Storage</span>
+                  <span class="tech-desc">Real-time data sync</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tech-category">
+              <div class="tech-category-header">
+                <h3 class="tech-category-title">Services & APIs</h3>
+                <div class="tech-category-icon">🗺️</div>
+              </div>
+              <ul class="tech-list">
+                <li class="tech-item">
+                  <span class="tech-icon" aria-hidden="true">🌐</span>
+                  <span class="tech-name">Google Maps Platform</span>
+                  <span class="tech-desc">Location services</span>
+                </li>
+                <li class="tech-item">
+                  <span class="tech-icon" aria-hidden="true">📍</span>
+                  <span class="tech-name">Geolocator Service</span>
+                  <span class="tech-desc">Precise positioning</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="repo-notice">
+            <div class="notice-icon">🔒</div>
+            <p class="notice-text">
+              <strong>Repository Access:</strong> Source code is maintained in a private repository. 
+              Professional inquiries for collaboration or demonstration are welcome.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section section-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">How It Works</span>
+            <h2 class="section-title">Adoption Process</h2>
+            <p class="section-description">
+              Simple, secure steps to connect pets with their forever homes.
+            </p>
+          </div>
+          
+          <ol class="process-steps">
+            <li class="process-step fade-in">
+              <span class="step-number">1</span>
+              <div class="step-content">
+                <h3 class="step-title">Create Account</h3>
+                <p class="step-description">Complete secure registration and profile setup</p>
+              </div>
+            </li>
+            <li class="process-step fade-in">
+              <span class="step-number">2</span>
+              <div class="step-content">
+                <h3 class="step-title">List or Browse</h3>
+                <p class="step-description">Post adoption listings or browse available pets in your area</p>
+              </div>
+            </li>
+            <li class="process-step fade-in">
+              <span class="step-number">3</span>
+              <div class="step-content">
+                <h3 class="step-title">Connect & Communicate</h3>
+                <p class="step-description">Use integrated WhatsApp to discuss adoption details</p>
+              </div>
+            </li>
+            <li class="process-step fade-in">
+              <span class="step-number">4</span>
+              <div class="step-content">
+                <h3 class="step-title">Complete Adoption</h3>
+                <p class="step-description">Finalize adoption process and welcome your new companion</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Connect With Us</h2>
+                <p class="contact-description">
+                  Interested in PetJo? Reach out for collaboration opportunities, 
+                  demonstration access, or to learn more about our platform.
+                </p>
+              </div>
+              
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <span class="method-icon" aria-hidden="true">📧</span>
+                  <div class="method-details">
+                    <h3 class="method-title">Email</h3>
+                    <a href="mailto:musaabalrabie@gmail.com" class="method-link">
+                      musaabalrabie@gmail.com
+                    </a>
+                  </div>
+                </div>
+                
+                <div class="contact-method">
+                  <span class="method-icon" aria-hidden="true">💬</span>
+                  <div class="method-details">
+                    <h3 class="method-title">WhatsApp</h3>
+                    <a href="https://wa.me/962795010353" class="method-link" target="_blank" rel="noopener">
+                      +962 7 9501 0353
+                    </a>
+                  </div>
+                </div>
+                
+                <div class="contact-method">
+                  <span class="method-icon" aria-hidden="true">📱</span>
+                  <div class="method-details">
+                    <h3 class="method-title">Instagram</h3>
+                    <a href="https://www.instagram.com/petjo.app/" class="method-link" target="_blank" rel="noopener">
+                      @petjo.app
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-cta fade-in">
+              <div class="cta-card">
+                <h3 class="cta-title">Request Application Access</h3>
+                <p class="cta-description">
+                  Professional demo and build access available upon request. 
+                  Contact us to schedule a personalized demonstration.
+                </p>
+                <a class="btn btn-primary" href="mailto:musaabalrabie@gmail.com?subject=PetJo Application Access Request">
+                  <span class="btn-icon">🔗</span>
+                  Request Demo Access
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <img
+              src="assets/img/logo.png"
+              alt="PetJo"
+              class="footer-logo"
+              width="32"
+              height="32"
+            />
+            <span class="footer-name">PetJo</span>
+          </div>
+          <p class="footer-copyright">
+            © <span id="currentYear"></span> PetJo Platform. 
+            Crafted with precision • Designed for impact
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Return to top of page">
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
